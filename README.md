@@ -1,5 +1,25 @@
-# Design of 5 Stage Pipelined MIPS32 RISC Processor  
-This repository contains the details and the code for the MIPS32 ISA based RISC Processor, which is implemented in 5 stage pipelined configuration.  
+# 5-Stage Pipelined MIPS32 RISC Processor (Verilog)
+
+A 5-stage pipelined processor implementing a subset of the MIPS32 ISA in Verilog (IF, ID, EX, MEM, WB), with an example-program testbench.
+
+> **Credit:** This is a learning project. I implemented it by following the published design and tutorial by [arpit306](https://github.com/arpit306/5-Stage-Pipelined-MIPS32-RISC-Processor-Design-on-Verilog). The architecture, documentation and diagrams below come from that original work. All credit for the design goes to the original author.
+
+## Highlights
+- 32 x 32-bit register file (R0 hardwired to 0), 32-bit program counter, word-addressable memory
+- Two-phase clock, 5 pipeline stages
+- Supported instructions: LW, SW, ADD, SUB, AND, OR, MUL, SLT, ADDI, SUBI, SLTI, BEQZ, BNEQZ, J, HLT
+- Load/store architecture: only LW and SW access memory
+
+## Simulation results
+_Waveform screenshots and register dump: to be added._
+
+## Author
+Mohamed Galal, Computer Engineering student. [GitHub](https://github.com/galal241359)
+
+---
+
+## Original documentation
+
 ## Table of contents  
 ▫️ [MIPS32](https://github.com/arpit306/5-Stage-Pipelined-MIPS32-RISC-Processor-Design-on-Verilog#%EF%B8%8F-mips32)  
 ▫️ [Addressing Modes](https://github.com/arpit306/5-Stage-Pipelined-MIPS32-RISC-Processor-Design-on-Verilog#%EF%B8%8F-addressing-modes)  
