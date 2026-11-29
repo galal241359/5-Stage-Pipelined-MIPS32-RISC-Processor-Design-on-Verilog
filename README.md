@@ -2,7 +2,7 @@
 
 A 5-stage pipelined processor implementing a subset of the MIPS32 ISA in Verilog (IF, ID, EX, MEM, WB), with an example-program testbench.
 
-> **Credit:** This is a learning project. I implemented it by following the published design  .
+> **Credit:** This is a learning project. I implemented it by following an online tutorial.
 
 ## Highlights
 - 32 x 32-bit register file (R0 hardwired to 0), 32-bit program counter, word-addressable memory
@@ -14,7 +14,7 @@ A 5-stage pipelined processor implementing a subset of the MIPS32 ISA in Verilog
 _Waveform screenshots and register dump: to be added._
 
 ## Author
-Mohamed Galal, Computer Engineering student. [GitHub](https://github.com/galal241359)
+Mohamed Galal, Computer Engineering student. [GitHub](https://github.com/galal241359) | [LinkedIn](https://www.linkedin.com/in/mohamed-galal-2133662a8) | [Google Scholar](https://scholar.google.com/citations?user=1NoDvhIAAAAJ)
 
 ---
 
