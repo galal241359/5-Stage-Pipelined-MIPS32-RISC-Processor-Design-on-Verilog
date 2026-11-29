@@ -2,7 +2,7 @@
 
 A 5-stage pipelined processor implementing a subset of the MIPS32 ISA in Verilog (IF, ID, EX, MEM, WB), with an example-program testbench.
 
-> **Credit:** This is a learning project. I implemented it by following the published design and tutorial by [arpit306](https://github.com/arpit306/5-Stage-Pipelined-MIPS32-RISC-Processor-Design-on-Verilog). The architecture, documentation and diagrams below come from that original work. All credit for the design goes to the original author.
+> **Credit:** This is a learning project. I implemented it by following the published design  .
 
 ## Highlights
 - 32 x 32-bit register file (R0 hardwired to 0), 32-bit program counter, word-addressable memory
